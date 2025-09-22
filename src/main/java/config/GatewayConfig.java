@@ -12,7 +12,7 @@ public class GatewayConfig {
         return builder.routes()
                 .route("hotel-management-service-api",
                         r -> r.path("/hotel-management-service/**")
-                                .uri("http://localhost:8080"))
+                                .uri("http://localhost:9091"))
                 .build();
     }
 }
